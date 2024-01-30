@@ -1,4 +1,4 @@
-In this lab, we set up a simulated network using Packet Tracer. Some of the instructions I would want to remember are the boxes at the bottom listing different options for connections. An important command to remember is 'ping'. 'Ping' sends packets to a specified IP address. I did not run into any problems in this lab. It was very clear and useful. 
+In this lab, we set up a simulated network using Packet Tracer. Some of the instructions I would want to remember are the boxes at the bottom listing different options for connections. An important command to remember is 'ping'. 'Ping' sends and retrieves packets using a specified IP address. I did not run into any problems in this lab. It was very clear and useful. 
 
 From this lab I learned how to deploy workstations and switches in Packet Tracer by clicking on the 'Device-Type Selection Box' and dragging switches onto the screen; then deploying the workstations by clicking on 'End Device' in the same box and proceeding by dragging the PC's onto the screen.
 
