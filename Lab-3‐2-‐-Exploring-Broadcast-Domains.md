@@ -9,7 +9,8 @@
 
 **Questions**  
 Make sure you understand ARP  
-- h
+- h  
+
 Make sure you know how to capture a packet and how to look through network traffic.  
 - h
 
