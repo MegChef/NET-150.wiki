@@ -9,8 +9,8 @@ An issue I ran into in this lab was I was unable to ping my partner's computer. 
 
 **Questions**  
 Make sure you understand ARP  
-- h  
+- An ARP is a protocol or procedure that connects an IP address to a MAC address, in a LAN. 
 
 Make sure you know how to capture a packet and how to look through network traffic.  
-- h
+- To capture a packet we use Wireshark to watch the network. We stop the capture and filter through the traffic using arp or icmp to find the wanted packets
 
