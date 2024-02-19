@@ -2,7 +2,7 @@
 In this lab, we used a multilayer switch to observe the use of a default gateway and how packets travel over a network. 
 
 **Commands & Instructions**  
-An important instruction in this lab is how to define our gateway address. to do this you will select a PC, click on the "Config" tab, press "Settings" under "GLOBAL", then enter the IP address next to the "Gateway" title. 
+An important instruction in this lab is how to define our gateway address. To do this you will select a PC, click on the "Config" tab, press "Settings" under "GLOBAL", then enter the IP address next to the "Gateway" title. 
 
 Now to connect the switch to the PCs we must click the switch, press "Config", click on your chosen interface, and then input information in the "IP configuration" section.
 
