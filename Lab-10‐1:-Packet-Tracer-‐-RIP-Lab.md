@@ -18,4 +18,5 @@ To add networks to RIP:
 * Now you will be able to enter any networks that need to be recognized. 
 
 **Problems & Troubleshooting**  
-The only issue I had was every time I tried to enter a certain network it would auto-correct to a different network address. I realized that it was doing that to encompass all the network addresses that shared the same beginning i.e. 10.10.20.0 and 10.10.10.0 => 10.0.0.0
+The only issue I had was every time I tried to enter a certain network it would auto-correct to a different network address. I realized that it was doing that to encompass all the network addresses that shared the same beginning.  
+i.e. 10.10.20.0 and 10.10.10.0 => 10.0.0.0
